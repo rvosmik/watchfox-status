@@ -1,7 +1,7 @@
 url: https://ops-domain.watchfox.io/healthz
 status: up
 code: 200
-responseTime: 246
-lastUpdated: 2026-12-25T02:51:19.530Z
+responseTime: 228
+lastUpdated: 2026-12-26T02:42:07.392Z
 startTime: 2026-07-04T17:21:36.263Z
 generator: Upptime <https://github.com/upptime/upptime>
