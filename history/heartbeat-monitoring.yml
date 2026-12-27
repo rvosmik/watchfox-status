@@ -1,7 +1,7 @@
 url: https://ops-heartbeat.watchfox.io/healthz
 status: up
 code: 200
-responseTime: 265
-lastUpdated: 2026-12-26T02:42:07.686Z
+responseTime: 76
+lastUpdated: 2026-12-27T02:08:54.421Z
 startTime: 2026-07-04T17:21:36.672Z
 generator: Upptime <https://github.com/upptime/upptime>
